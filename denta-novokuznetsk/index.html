@@ -93,8 +93,8 @@ const reviewRoot=document.querySelector('#review-list');
 reviews.forEach(([name,date,text])=>{const el=document.createElement('article');el.className='review';el.innerHTML='<div class="review-top"><span class="review-name"></span><span class="review-date"></span></div><div class="review-stars">★★★★★</div><p></p><a href="https://yandex.ru/maps/org/denta/1052701405/reviews/" target="_blank" rel="noopener">Источник: Яндекс Карты ↗</a>';el.querySelector('.review-name').textContent=name;el.querySelector('.review-date').textContent=date;el.querySelector('p').textContent=text;reviewRoot.append(el)});
 const photos=[
 ["photo_024.jpg","https://avatars.mds.yandex.net/get-altay/6955494/2a00000183055ae602c0cf4f8496ce9f1d36/orig"],
-["photo_003.jpg","https://avatars.mds.yandex.net/get-altay/5509094/2a0000017cb0242cd4bddca2f6e23eecb5e6/orig"],
-["photo_008.jpg","https://avatars.mds.yandex.net/get-altay/5649895/2a00000181454c9d78d717582c9c2f66385e/orig"],
+["photo_003.jpg","https://avatars.mds.yandex.net/get-altay/5649895/2a00000181454c9d78d717582c9c2f66385e/orig"],
+["photo_008.jpg","https://avatars.mds.yandex.net/get-altay/6249106/2a000001807f1f9185f8672c188fb05d021b/orig"],
 ["photo_027.jpg","https://avatars.mds.yandex.net/get-altay/15066961/2a00000197e60b76d7680408b6f68900019b/orig"],
 ["photo_001.jpg","https://avatars.mds.yandex.net/get-altay/5509094/2a0000017cb0242cd4bddca2f6e23eecb5e6/orig"],
 ["photo_018.jpg","https://avatars.mds.yandex.net/get-altay/5236021/2a0000017c3472f5b0456dd3050aa19d9d64/orig"],
@@ -108,17 +108,17 @@ const photos=[
 ["photo_015.jpg","https://avatars.mds.yandex.net/get-altay/6195924/2a0000018f961e3e938897b583cd2de2bea0/orig"],
 ["photo_023.jpg","https://avatars.mds.yandex.net/get-altay/5533948/2a0000017dab0d403f42fcb387f1c9ef53aa/orig"],
 ["photo_014.jpg","https://avatars.mds.yandex.net/get-altay/1618837/2a00000168ab44607dc6e698de6aa0bb154f/orig"],
-["photo_016.jpg","https://avatars.mds.yandex.net/get-altay/15650736/2a00000198242389a221be1783c938bf61a8/orig"],
+["photo_016.jpg","https://avatars.mds.yandex.net/get-altay/11124269/2a000001928ec18db27eb73f3e835533d772/orig"],
 ["photo_012.jpg","https://avatars.mds.yandex.net/get-altay/753950/2a000001879306abc6599b2f980c2ef3a24a/orig"],
 ["photo_011.jpg","https://avatars.mds.yandex.net/get-altay/11124269/2a000001928ec18db27eb73f3e835533d772/orig"],
 ["photo_021.jpg","https://avatars.mds.yandex.net/get-altay/18109934/2a0000019c547b07af41988993a366850786/orig"],
-["photo_007.jpg","https://avatars.mds.yandex.net/get-altay/7368569/2a000001845cb81bd85f164c1a57c4dcb533/orig"],
+["photo_007.jpg","https://avatars.mds.yandex.net/get-altay/914620/2a00000161ba2b4559de3ac3890188fab69f/orig"],
 ["photo_010.jpg","https://avatars.mds.yandex.net/get-altay/4663168/2a000001782cb68b9eaa840337ce40d48fe5/orig"],
 ["photo_009.jpg","https://avatars.mds.yandex.net/get-altay/4587805/2a0000017931fe901d067d24141766f2ffee/orig"],
 ["photo_019.jpg","https://avatars.mds.yandex.net/get-altay/2805836/2a0000017075d1d79b9fad5a63facc74245e/orig"],
 ["photo_026.jpg","https://avatars.mds.yandex.net/get-altay/1773749/2a00000186f696c124911b57b55e076ee97b/orig"],
 ["photo_002.jpg","https://avatars.mds.yandex.net/get-altay/933207/2a00000161ba2b440ddee13f23a26b94b21d/orig"],
-["photo_017.jpg","https://avatars.mds.yandex.net/get-altay/15066961/2a00000197e60b76d7680408b6f68900019b/orig"]
+["photo_017.jpg","https://avatars.mds.yandex.net/get-altay/7368569/2a000001845cb81bd85f164c1a57c4dcb533/orig"]
 ];
 const gallery=document.querySelector('#gallery-grid');
 photos.forEach(([name,url],i)=>{const b=document.createElement('button');b.innerHTML='<img loading="lazy" alt=""><span>Фото клиники · '+(i+1)+'</span>';b.querySelector('img').src=url;b.querySelector('img').alt='Фотография стоматологии Дента, '+name;b.onclick=()=>window.open(url,'_blank','noopener');gallery.append(b)});
